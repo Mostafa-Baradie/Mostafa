@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الملف الشخصي</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card {
+            background: white;
+            width: 350px;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+            border: 4px solid #2a5298;
+        }
+
+        h1 {
+            margin: 10px 0 5px;
+        }
+
+        .birthdate {
+            color: gray;
+            margin-bottom: 15px;
+        }
+
+        .links a {
+            display: block;
+            margin: 8px 0;
+            padding: 10px;
+            border-radius: 8px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .links a:hover {
+            opacity: 0.8;
+        }
+
+        .whatsapp {
+            background: #25D366;
+        }
+
+        .facebook {
+            background: #1877F2;
+        }
+
+        .instagram {
+            background: #E4405F;
+        }
+
+        .snapchat {
+            background: #FFFC00;
+            color: black;
+        }
+
+        .github {
+            background: #333;
+        }
+
+        .telegram {
+            background: #0088cc;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+        <!-- الصورة -->
+        <img src="your-image.jpg" alt="الصورة الشخصية" class="profile-img">
+
+        <!-- الاسم -->
+        <h1>اسمك هنا</h1>
+
+        <!-- تاريخ الميلاد -->
+        <div class="birthdate">تاريخ الميلاد: 01/01/2000</div>
+
+        <!-- الروابط -->
+        <div class="links">
+            <a href="https://wa.me/966XXXXXXXXX" target="_blank" class="whatsapp">واتساب</a>
+            <a href="https://facebook.com/username" target="_blank" class="facebook">فيسبوك</a>
+            <a href="https://instagram.com/username" target="_blank" class="instagram">إنستجرام</a>
+            <a href="https://snapchat.com/add/username" target="_blank" class="snapchat">سنابشات</a>
+            <a href="https://github.com/username" target="_blank" class="github">GitHub</a>
+            <a href="https://t.me/username" target="_blank" class="telegram">Telegram</a>
+        </div>
+    </div>
+
+</body>
+
+</html>
